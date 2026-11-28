@@ -13,9 +13,60 @@ I develop practical cybersecurity projects that simulate enterprise security ope
 
 ## Certifications & Training
 
-- CompTIA Security+ — Certified
-- CompTIA CySA+ — In Progress
-- Infosec Institute — Cybersecurity Intensive
+- **CompTIA Security+** — Certified
+- **CompTIA CySA+** — In Progress
+- **Infosec Institute** — Cybersecurity Intensive
+
+## Featured Cybersecurity Projects
+
+### Operation Silent Breach — Enterprise SOC Simulation
+
+**Splunk Enterprise | SPL | Sysmon | EDR | Incident Response | Detection Engineering**
+
+Designed and operated a simulated enterprise Security Operations Center to demonstrate end-to-end security monitoring, alert management, incident investigation, and detection engineering.
+
+#### Enterprise SOC Monitoring Dashboard
+
+![Enterprise SOC Operations Center](./soc-dashboard.png)
+
+#### Project Results
+
+| Metric | Result |
+|---|---:|
+| Security Events Ingested | 16,452 |
+| Security Telemetry Sources | 6 |
+| EDR Alerts Investigated | 25 |
+| False Positives Closed | 24 |
+| True Positives Escalated | 1 |
+| Potential Alert Volume Reduction | 96% |
+| Known True Positives Retained | 1 of 1 |
+| Synthetic Detection Tests Passed | 6 of 6 |
+
+#### Technical Accomplishments
+
+- Developed a centralized Splunk SOC monitoring dashboard for enterprise security telemetry.
+- Built a persistent alert management workflow supporting investigation, disposition, documentation, and escalation.
+- Investigated and documented 25 endpoint security alerts.
+- Identified and escalated a true-positive incident involving suspected credential compromise, suspicious PowerShell execution, potential command-and-control activity, and data staging.
+- Correlated authentication, endpoint, DNS, and firewall telemetry to reconstruct an incident timeline.
+- Developed evidence-based containment and remediation recommendations.
+- Designed and backtested SPL-based detection tuning logic.
+- Validated detection logic against historical alerts and six synthetic test cases.
+
+Detection tuning demonstrated a potential 96% reduction in historical alert volume while retaining the only known true positive. Results are based on simulated telemetry and historical backtesting, not production deployment.
+
+#### Project Deliverables
+
+- Professional technical case study
+- Enterprise SOC dashboard
+- True-positive incident investigation
+- False-positive investigation
+- Detection engineering and validation report
+- SPL detection and backtesting queries
+- Supporting investigation evidence
+- Simulated enterprise security datasets
+
+**[View Full Project — Operation Silent Breach](https://github.com/Jburnleycyber/Operation-Silent-Breach)**
 
 ## Technical Skills
 
@@ -28,27 +79,10 @@ I develop practical cybersecurity projects that simulate enterprise security ope
 | Detection Engineering | Behavioral Analysis, Detection Tuning, Historical Backtesting |
 | Identity & Access | Active Directory, Microsoft Entra ID, MFA |
 | Network Security | TCP/IP, DNS, Firewall Analysis, VPN |
-| Frameworks | MITRE ATT&CK, NIST |
+| Security Frameworks | MITRE ATT&CK, NIST |
 | Operating Systems | Windows, Linux, macOS |
-
-## Featured Cybersecurity Projects
-
-### Operation Silent Breach — Enterprise SOC Simulation
-
-Designed and operated a simulated enterprise security operations environment using Splunk Enterprise.
-
-- Ingested 16,452 security events across six telemetry sources.
-- Developed a centralized SOC monitoring dashboard.
-- Built a persistent alert management workflow.
-- Investigated 25 EDR alerts and documented their dispositions.
-- Closed 24 false positives and escalated one true-positive incident.
-- Correlated authentication, endpoint, DNS, and firewall telemetry.
-- Developed and backtested detection tuning logic demonstrating a potential 96% reduction in alert volume while retaining the only known true positive.
-- Successfully validated six synthetic detection test cases.
-
-The repository includes technical reports, investigation evidence, SPL queries, and simulated security telemetry.
-
-[View Operation Silent Breach](https://github.com/Jburnleycyber/Operation-Silent-Breach)
+| IT Administration | Microsoft 365, Endpoint Troubleshooting, Technical Support |
+| Documentation | Incident Reporting, Ticket Management, Evidence Collection |
 
 ## Areas of Focus
 
@@ -58,9 +92,16 @@ The repository includes technical reports, investigation evidence, SPL queries, 
 - Threat Hunting
 - Detection Engineering
 - SIEM and EDR Technologies
+- Continuous Security Monitoring
+
+## Professional Development
+
+Continuously developing practical cybersecurity skills through hands-on security investigations, enterprise SOC simulations, detection engineering projects, and professional certification preparation.
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/jarrel-burnley-00580839b/)
+**[LinkedIn](https://www.linkedin.com/in/jarrel-burnley-00580839b/)**
+
+**[GitHub](https://github.com/Jburnleycyber)**
 
 Houston, Texas | Open to Remote Cybersecurity Opportunities
