@@ -48,7 +48,7 @@ Designed and operated a simulated enterprise security operations environment usi
 
 The repository includes technical reports, investigation evidence, SPL queries, and simulated security telemetry.
 
-[View Operation Silent Breach](../Operation-Silent-Breach)
+[View Operation Silent Breach]([View Operation Silent Breach](https://github.com/Jburnleycyber/Operation-Silent-Breach)
 
 ## Areas of Focus
 
