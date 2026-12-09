@@ -18,7 +18,10 @@ I develop practical cybersecurity projects that simulate enterprise security ope
 - **Infosec Institute** — Cybersecurity Intensive
 
 ## Featured Cybersecurity Projects
-
+- [Operation Silent Breach](https://github.com/Jburnleycyber/Operation-Silent-Breach): Triaged 25 endpoint alerts in Splunk and escalated one suspected compromise.
+- [Operation Shadow Identity](https://github.com/Jburnleycyber/Operation-Shadow-Identity): Investigated simulated password spraying against 30 accounts and validated a KQL detection in Microsoft Sentinel.
+- [Operation Access Control](https://github.com/Jburnleycyber/Operation-Access-Control): Verified employee access changes, session logout, and blocked sign-in in Keycloak.
+- [Operation Iron Shield](https://github.com/Jburnleycyber/Operation-Iron-Shield): Remediated 17 critical and high-severity findings and verified the fixes with a Nessus rescan.
 ### Operation Silent Breach — Enterprise SOC Simulation
 
 **Splunk Enterprise | SPL | Sysmon | EDR | Incident Response | Detection Engineering**
