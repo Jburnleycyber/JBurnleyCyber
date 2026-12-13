@@ -18,11 +18,11 @@ I develop practical cybersecurity projects that simulate enterprise security ope
 - **Infosec Institute** — Cybersecurity Intensive
 
 ## Featured Cybersecurity Projects
-- [Operation Silent Breach](https://github.com/Jburnleycyber/Operation-Silent-Breach): Triaged 25 endpoint alerts in Splunk and escalated one suspected compromise.
-- [Operation Shadow Identity](https://github.com/Jburnleycyber/Operation-Shadow-Identity): Investigated simulated password spraying against 30 accounts and validated a KQL detection in Microsoft Sentinel.
-- [Operation Access Control](https://github.com/Jburnleycyber/Operation-Access-Control): Verified employee access changes, session logout, and blocked sign-in in Keycloak.
-- [Operation Cloud Access](https://github.com/Jburnleycyber/Operation-Cloud-Access): Verified Microsoft Entra ID app assignment and fresh sign-in denial after access removal using audit and sign-in logs.
-- [Operation Iron Shield](https://github.com/Jburnleycyber/Operation-Iron-Shield): Remediated 17 critical and high-severity findings and verified the fixes with a Nessus rescan.
+- [Operation Silent Breach](https://github.com/Jburnleycyber/Operation-Silent-Breach): Built a Splunk dashboard covering 16,452 simulated events across six log sources. Triaged 25 endpoint alerts, closed 24 as false positives, and correlated VPN, endpoint, DNS, and firewall logs to escalate one suspected account compromise.
+- [Operation Shadow Identity](https://github.com/Jburnleycyber/Operation-Shadow-Identity): Investigated a simulated password spray targeting 30 accounts in Microsoft Sentinel and checked subsequent sign-ins for signs of compromise. Built a scheduled KQL detection mapped to MITRE ATT&CK and validated it against four scenarios, including three that should not trigger an alert.
+- [Operation Access Control](https://github.com/Jburnleycyber/Operation-Access-Control): Used Keycloak to handle three mock access requests: onboard an employee, transfer them from Support to Finance, and offboard them. Verified that old group access was removed, the existing session was explicitly ended, and a fresh sign-in was denied.
+- [Operation Cloud Access](https://github.com/Jburnleycyber/Operation-Cloud-Access): Configured a Microsoft Entra ID test app to require user assignment, then compared sign-ins from assigned and unassigned users. Removed the assigned user’s app access without disabling the account and used audit and sign-in logs to verify that the next sign-in was denied.
+- [Operation Iron Shield](https://github.com/Jburnleycyber/Operation-Iron-Shield): Used an authenticated Nessus scan to identify 17 critical and high-severity findings on a Windows 11 lab VM. Applied updates, investigated and fixed the one high-severity finding that remained, then confirmed zero critical or high findings in the final authenticated scan.
 ### Operation Silent Breach — Enterprise SOC Simulation
 
 **Splunk Enterprise | SPL | Sysmon | EDR | Incident Response | Detection Engineering**
